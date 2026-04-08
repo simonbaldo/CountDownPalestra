@@ -7,7 +7,7 @@
 #define NUM_DIGITS       2      // Solo 2 cifre
 #define LED_PIN          6
 #define COLOR_BUTTON_PIN 5      
-#define BRIGHTNESS       255    // Massima luminosità
+#define BRIGHTNESS       240   // Massima luminosità
 
 #define LED_TYPE         WS2812B
 #define COLOR_ORDER      GRB
